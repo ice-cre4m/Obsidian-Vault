@@ -64,3 +64,31 @@ OSCP es muy importante por ejemplo para un perfil de red team aunque es bastante
 
 # Primera hackaton 
 Documentacion: ![[DocumentacionHackaton.pdf]]
+
+
+
+
+# HASH
+La huella digital que prueba que los datos no cambiaron. 
+
+Funcion matematica que conviertes datos de cualqeuri tamnano en un valor de longitud fija. A esto se le conoce como resuen criptografico. 
+Es unidireccional, es decir, desde el hash no se puede reconstruir el dato original. El mismo dato siempre produce el mismo hash. 
+
+Valida la integridad porque cualquier cambio se detecta. Si cambia un solo bit, el hash resultante es totalmente distinto. El mas usado es SHA 256.
+
+
+# Firewall
+![[Pasted image 20261117191515.png]]
+
+### Anatomia de una regla de firewall 
+Origen: Quine inicia la conecion
+
+Destino: A que recurso
+Servicio:  Puerto y protocolo - por ejemplos https 443
+Accion: Permitir o denegar la conexion
+Registro: Si se audita o no - la recomendacion es que todas las reglas se auditen
+Zona: Interzas de entrada
+
+
+Las relfas se leen de abajoa  arriba y se va por la primera que coincide
+\

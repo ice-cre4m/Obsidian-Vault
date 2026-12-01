@@ -8,7 +8,35 @@
         "type": "tabs",
         "children": [
           {
-            "id": "b19f59e99b5be491",
+            "id": "f16a437a7f094085",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Nodejs Notes/Node js fundamentos.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Node js fundamentos"
+            }
+          },
+          {
+            "id": "824c38cdb4dce2e0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "NET/Curso de fundamentos de .NET.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Curso de fundamentos de .NET"
+            }
+          },
+          {
+            "id": "0410c4b1a1e6c585",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -22,21 +50,21 @@
             }
           },
           {
-            "id": "f16a437a7f094085",
+            "id": "a192f9c6b4603ed1",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "file:/Users/icecre4m/Documents/Hackaton Estudia/arquitectura_integral_antifraude_yuma_pay.md",
+                "file": "file:C:/Users/LoveUIcecre4m/Downloads/README.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "arquitectura_integral_antifraude_yuma_pay"
+              "title": "README"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -203,8 +231,13 @@
       "bases:Crear nueva base": false
     }
   },
-  "active": "f16a437a7f094085",
+  "active": "a192f9c6b4603ed1",
   "lastOpenFiles": [
+    "Pasted image 20261117191515.png",
+    "NET/Fundamentos de C.md",
+    "NET/Curso de fundamentos de .NET.md",
+    "Nodejs Notes/Node js fundamentos.md",
+    "NET",
     "Ciberseguridad EstudIA/Curso Estud-IA  (Ciberseguridad).md",
     "carpeta sin título",
     "Ciberseguridad EstudIA/DocumentacionHackaton.pdf",

@@ -1,0 +1,1 @@
+Node js es el motor para ejecutar javascript fuera del navegador y poder crear cosas como aplicaciones moviles o de escritorio.  
